@@ -1,39 +1,39 @@
-<!doctype html><html lang='en'><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>SAI LAMMPS multi-GPU tests</title><style>body{max-width:1100px;margin:3em auto;padding:0 1em;font:16px system-ui}table{border-collapse:collapse}td,th{padding:.5em;border:1px solid #bbb;text-align:left}pre{white-space:pre-wrap}</style><h1>SAI LAMMPS multi-GPU tests: PASS</h1><p>Develop commit <a href='https://github.com/lammps/lammps/commit/298d74992c38296279a7d13cf96c0a706dd4eca6'>298d74992c38296279a7d13cf96c0a706dd4eca6</a><br>Completed: 2026-12-01T21:20:00Z</p><p>LJ and PPPM CPU/GPU numerical comparisons; 1, 2 and 4 GPUs on one node, and 8 GPUs on two nodes. Timings are diagnostic, not a scaling benchmark.</p><p>Runtime settings: {&quot;UCX_TLS&quot;: &quot;^cuda_ipc&quot;}</p><p><a href='junit.xml'>JUnit XML</a> | <a href='summary.json'>Summary JSON</a> | <a href='raw.tar.gz'>Raw inputs and outputs</a> | <a href='manifest.json'>File hashes</a> | <a href='https://github.com/Stardust0831/lammps/actions/runs/46747126427'>GitHub run</a></p><table><tr><th>Case</th><th>Status</th><th>Seconds</th><th>Details</th></tr><tr><td>provenance</td><td>pass</td><td>0</td><td>Git info (HEAD / 298d7499-modified)</td></tr><tr><td>lj-cpu-1</td><td>pass</td><td>2.744227</td><td></td></tr><tr><td>lj-gpu-1</td><td>pass</td><td>2.845529</td><td></td></tr><tr><td>lj-gpu-2</td><td>pass</td><td>3.293527</td><td></td></tr><tr><td>lj-gpu-4</td><td>pass</td><td>3.544603</td><td></td></tr><tr><td>lj-gpu-8-2nodes</td><td>pass</td><td>5.453984</td><td></td></tr><tr><td>lj-kokkos-1</td><td>pass</td><td>2.992851</td><td></td></tr><tr><td>lj-kokkos-2</td><td>pass</td><td>3.443129</td><td></td></tr><tr><td>lj-kokkos-4</td><td>pass</td><td>3.748391</td><td></td></tr><tr><td>lj-kokkos-8-2nodes</td><td>pass</td><td>5.253064</td><td></td></tr><tr><td>pppm-cpu-1</td><td>pass</td><td>2.692632</td><td></td></tr><tr><td>pppm-gpu-1</td><td>pass</td><td>2.994699</td><td></td></tr><tr><td>pppm-gpu-2</td><td>pass</td><td>3.443723</td><td></td></tr><tr><td>pppm-gpu-4</td><td>pass</td><td>3.594396</td><td></td></tr><tr><td>pppm-gpu-8-2nodes</td><td>pass</td><td>5.068306</td><td></td></tr><tr><td>pppm-kokkos-1</td><td>pass</td><td>3.043712</td><td></td></tr><tr><td>pppm-kokkos-2</td><td>pass</td><td>3.796492</td><td></td></tr><tr><td>pppm-kokkos-4</td><td>pass</td><td>3.850702</td><td></td></tr><tr><td>pppm-kokkos-8-2nodes</td><td>pass</td><td>5.564972</td><td></td></tr></table><h2>Machine and build</h2><pre>{
+<!doctype html><html lang='en'><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>SAI LAMMPS multi-GPU tests</title><style>body{max-width:1100px;margin:3em auto;padding:0 1em;font:16px system-ui}table{border-collapse:collapse}td,th{padding:.5em;border:1px solid #bbb;text-align:left}pre{white-space:pre-wrap}</style><h1>SAI LAMMPS multi-GPU tests: PASS</h1><p>Develop commit <a href='https://github.com/lammps/lammps/commit/298d74992c38296279a7d13cf96c0a706dd4eca6'>298d74992c38296279a7d13cf96c0a706dd4eca6</a><br>Completed: 2026-12-02T20:18:50Z</p><p>LJ and PPPM CPU/GPU numerical comparisons; 1, 2 and 4 GPUs on one node, and 8 GPUs on two nodes. Timings are diagnostic, not a scaling benchmark.</p><p>Runtime settings: {&quot;UCX_TLS&quot;: &quot;^cuda_ipc&quot;}</p><p><a href='junit.xml'>JUnit XML</a> | <a href='summary.json'>Summary JSON</a> | <a href='raw.tar.gz'>Raw inputs and outputs</a> | <a href='manifest.json'>File hashes</a> | <a href='https://github.com/Stardust0831/lammps/actions/runs/46961581211'>GitHub run</a></p><table><tr><th>Case</th><th>Status</th><th>Seconds</th><th>Details</th></tr><tr><td>provenance</td><td>pass</td><td>0</td><td>Git info (HEAD / 298d7499-modified)</td></tr><tr><td>lj-cpu-1</td><td>pass</td><td>2.242729</td><td></td></tr><tr><td>lj-gpu-1</td><td>pass</td><td>2.54185</td><td></td></tr><tr><td>lj-gpu-2</td><td>pass</td><td>2.74238</td><td></td></tr><tr><td>lj-gpu-4</td><td>pass</td><td>3.029591</td><td></td></tr><tr><td>lj-gpu-8-2nodes</td><td>pass</td><td>4.949678</td><td></td></tr><tr><td>lj-kokkos-1</td><td>pass</td><td>2.441039</td><td></td></tr><tr><td>lj-kokkos-2</td><td>pass</td><td>2.791682</td><td></td></tr><tr><td>lj-kokkos-4</td><td>pass</td><td>3.493206</td><td></td></tr><tr><td>lj-kokkos-8-2nodes</td><td>pass</td><td>4.300078</td><td></td></tr><tr><td>pppm-cpu-1</td><td>pass</td><td>2.591876</td><td></td></tr><tr><td>pppm-gpu-1</td><td>pass</td><td>2.592929</td><td></td></tr><tr><td>pppm-gpu-2</td><td>pass</td><td>2.641429</td><td></td></tr><tr><td>pppm-gpu-4</td><td>pass</td><td>3.292545</td><td></td></tr><tr><td>pppm-gpu-8-2nodes</td><td>pass</td><td>4.45159</td><td></td></tr><tr><td>pppm-kokkos-1</td><td>pass</td><td>2.792748</td><td></td></tr><tr><td>pppm-kokkos-2</td><td>pass</td><td>3.342697</td><td></td></tr><tr><td>pppm-kokkos-4</td><td>pass</td><td>3.444329</td><td></td></tr><tr><td>pppm-kokkos-8-2nodes</td><td>pass</td><td>5.001347</td><td></td></tr></table><h2>Machine and build</h2><pre>{
   &quot;nodes&quot;: [
     {
       &quot;affinity&quot;: [
+        0,
+        1,
+        2,
+        3,
         4,
         5,
         6,
         7,
+        8,
+        9,
+        10,
+        11,
         12,
         13,
         14,
         15,
-        52,
-        53,
-        54,
-        55,
-        56,
-        57,
-        58,
-        59,
+        64,
+        65,
+        66,
+        67,
         68,
         69,
         70,
         71,
+        72,
+        73,
+        74,
+        75,
         76,
         77,
         78,
-        79,
-        116,
-        117,
-        118,
-        119,
-        120,
-        121,
-        122,
-        123
+        79
       ],
       &quot;cpu&quot;: &quot;AMD Ryzen Threadripper PRO 5995WX 64-Cores&quot;,
       &quot;devices&quot;: [
@@ -41,65 +41,65 @@
           &quot;driver&quot;: &quot;550.163.01&quot;,
           &quot;index&quot;: &quot;0&quot;,
           &quot;name&quot;: &quot;Tesla V100-SXM2-16GB&quot;,
-          &quot;uuid&quot;: &quot;GPU-1cb18589-8c64-7e71-7938-71f6ae5ee0ba&quot;
+          &quot;uuid&quot;: &quot;GPU-4af56c69-4846-275f-5138-9a9f9b9f7719&quot;
         },
         {
           &quot;driver&quot;: &quot;550.163.01&quot;,
           &quot;index&quot;: &quot;1&quot;,
           &quot;name&quot;: &quot;Tesla V100-SXM2-16GB&quot;,
-          &quot;uuid&quot;: &quot;GPU-d10e2fb7-b6fe-93d5-83f2-35aba2b2be30&quot;
+          &quot;uuid&quot;: &quot;GPU-d6980b54-7e23-2659-af57-417d6bac3081&quot;
         },
         {
           &quot;driver&quot;: &quot;550.163.01&quot;,
           &quot;index&quot;: &quot;2&quot;,
           &quot;name&quot;: &quot;Tesla V100-SXM2-16GB&quot;,
-          &quot;uuid&quot;: &quot;GPU-e09883d7-b538-6c6e-3c37-de6ac0e22a27&quot;
+          &quot;uuid&quot;: &quot;GPU-fc792d86-01b4-1a2c-004a-020f6b929070&quot;
         },
         {
           &quot;driver&quot;: &quot;550.163.01&quot;,
           &quot;index&quot;: &quot;3&quot;,
           &quot;name&quot;: &quot;Tesla V100-SXM2-16GB&quot;,
-          &quot;uuid&quot;: &quot;GPU-a2ccb350-f7b0-1223-a920-5dd83eec015f&quot;
+          &quot;uuid&quot;: &quot;GPU-e44452f9-e066-90ba-c987-01fe3cdfe1ad&quot;
         }
       ],
       &quot;logical_cpus&quot;: &quot;128&quot;,
-      &quot;node&quot;: &quot;16v100n18&quot;,
-      &quot;operating_system&quot;: &quot;Linux 16v100n18.mr-sai.ai 5.15.0-100-generic #110-Ubuntu SMP Wed Feb 7 13:27:48 UTC 2024 x86_64&quot;
+      &quot;node&quot;: &quot;16v100n69&quot;,
+      &quot;operating_system&quot;: &quot;Linux 16v100n69.mr-sai.ai 5.15.0-100-generic #110-Ubuntu SMP Wed Feb 7 13:27:48 UTC 2024 x86_64&quot;
     },
     {
       &quot;affinity&quot;: [
-        48,
-        49,
-        50,
-        51,
-        52,
-        53,
-        54,
-        55,
-        56,
-        57,
-        58,
-        59,
-        60,
-        61,
-        62,
-        63,
-        112,
-        113,
-        114,
-        115,
-        116,
-        117,
-        118,
-        119,
-        120,
-        121,
-        122,
-        123,
-        124,
-        125,
-        126,
-        127
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
       ],
       &quot;cpu&quot;: &quot;AMD Ryzen Threadripper PRO 5995WX 64-Cores&quot;,
       &quot;devices&quot;: [
@@ -107,33 +107,33 @@
           &quot;driver&quot;: &quot;550.163.01&quot;,
           &quot;index&quot;: &quot;0&quot;,
           &quot;name&quot;: &quot;Tesla V100-SXM2-16GB&quot;,
-          &quot;uuid&quot;: &quot;GPU-9b303d83-ecc2-0cd7-2c64-16490df61acc&quot;
+          &quot;uuid&quot;: &quot;GPU-5dd77bb9-3b28-4143-e53b-9e122cf792f6&quot;
         },
         {
           &quot;driver&quot;: &quot;550.163.01&quot;,
           &quot;index&quot;: &quot;1&quot;,
           &quot;name&quot;: &quot;Tesla V100-SXM2-16GB&quot;,
-          &quot;uuid&quot;: &quot;GPU-de075d7f-f323-0c9d-322a-060c06a85335&quot;
+          &quot;uuid&quot;: &quot;GPU-872dfdd3-90a7-7a8d-f8a2-63c12ca54b3b&quot;
         },
         {
           &quot;driver&quot;: &quot;550.163.01&quot;,
           &quot;index&quot;: &quot;2&quot;,
           &quot;name&quot;: &quot;Tesla V100-SXM2-16GB&quot;,
-          &quot;uuid&quot;: &quot;GPU-638a5bef-f0d1-a7b9-3510-0e8d7c46d418&quot;
+          &quot;uuid&quot;: &quot;GPU-e665b6ba-134c-a1e0-bb86-1f107372b6b3&quot;
         },
         {
           &quot;driver&quot;: &quot;550.163.01&quot;,
           &quot;index&quot;: &quot;3&quot;,
           &quot;name&quot;: &quot;Tesla V100-SXM2-16GB&quot;,
-          &quot;uuid&quot;: &quot;GPU-e22c62f5-f8c0-cc5c-b89e-870bf4193c42&quot;
+          &quot;uuid&quot;: &quot;GPU-44738751-db6c-4a95-4791-26e733489813&quot;
         }
       ],
       &quot;logical_cpus&quot;: &quot;128&quot;,
-      &quot;node&quot;: &quot;16v100n44&quot;,
-      &quot;operating_system&quot;: &quot;Linux 16v100n44.mr-sai.ai 5.15.0-100-generic #110-Ubuntu SMP Wed Feb 7 13:27:48 UTC 2024 x86_64&quot;
+      &quot;node&quot;: &quot;16v100n70&quot;,
+      &quot;operating_system&quot;: &quot;Linux 16v100n70.mr-sai.ai 5.15.0-100-generic #110-Ubuntu SMP Wed Feb 7 13:27:48 UTC 2024 x86_64&quot;
     }
   ],
-  &quot;operating_system&quot;: &quot;Linux 16v100n18.mr-sai.ai 5.15.0-100-generic #110-Ubuntu SMP Wed Feb 7 13:27:48 UTC 2024 x86_64&quot;,
+  &quot;operating_system&quot;: &quot;Linux 16v100n69.mr-sai.ai 5.15.0-100-generic #110-Ubuntu SMP Wed Feb 7 13:27:48 UTC 2024 x86_64&quot;,
   &quot;mpi&quot;: &quot;mpirun (Open MPI) 5.0.10\n\nReport bugs to https://www.open-mpi.org/community/help/&quot;,
   &quot;threads_per_rank&quot;: 1,
   &quot;partition&quot;: &quot;16V100&quot;,
