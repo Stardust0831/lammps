@@ -1,30 +1,22 @@
 {
-  "action_url": "https://github.com/Stardust0831/lammps/actions/runs/46961581211",
-  "binary_git_info": "Git info (HEAD / 298d7499-modified)",
+  "action_url": "https://github.com/Stardust0831/lammps/actions/runs/47194280294",
+  "binary_git_info": "Git info (HEAD / 62b35e99-modified)",
   "binary_modified": true,
   "branch": "develop",
-  "commit": "298d74992c38296279a7d13cf96c0a706dd4eca6",
+  "commit": "62b35e99e8898cf1c4a4ba4495c89ca9e4e48560",
   "compiler": "Compiler: GNU C++ 14.3.0 with OpenMP 4.5",
   "controller_digest": "d533525537d66d898c21b2e1e3a42c85e03353de82c6364778281240eaec28e8",
   "controller_sha": "fa35049182bc58ab0df29b796500532425b47167",
-  "date": "2026-12-02T20:18:50Z",
+  "date": "2026-12-03T20:20:53Z",
   "errors": 0,
   "failures": 0,
-  "image_sha256": "99d67f383a0e46ee453193462936354f8780581b878422d34ca4136d3b1a8dd0",
+  "image_sha256": "8aa5651614d1b709003864c22636967db20087920a22d472bd070ab9209ba8b9",
   "machine": {
     "compiler": "Compiler: GNU C++ 14.3.0 with OpenMP 4.5",
     "mpi": "mpirun (Open MPI) 5.0.10\n\nReport bugs to https://www.open-mpi.org/community/help/",
     "nodes": [
       {
         "affinity": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
           8,
           9,
           10,
@@ -33,14 +25,14 @@
           13,
           14,
           15,
-          64,
-          65,
-          66,
-          67,
-          68,
-          69,
-          70,
-          71,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
           72,
           73,
           74,
@@ -48,7 +40,15 @@
           76,
           77,
           78,
-          79
+          79,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123
         ],
         "cpu": "AMD Ryzen Threadripper PRO 5995WX 64-Cores",
         "devices": [
@@ -56,65 +56,65 @@
             "driver": "550.163.01",
             "index": "0",
             "name": "Tesla V100-SXM2-16GB",
-            "uuid": "GPU-4af56c69-4846-275f-5138-9a9f9b9f7719"
+            "uuid": "GPU-efa1917d-bbef-30ba-fa0d-198db12d6c8f"
           },
           {
             "driver": "550.163.01",
             "index": "1",
             "name": "Tesla V100-SXM2-16GB",
-            "uuid": "GPU-d6980b54-7e23-2659-af57-417d6bac3081"
+            "uuid": "GPU-8fac6f75-16ad-4eec-a457-3ceb649f206e"
           },
           {
             "driver": "550.163.01",
             "index": "2",
             "name": "Tesla V100-SXM2-16GB",
-            "uuid": "GPU-fc792d86-01b4-1a2c-004a-020f6b929070"
+            "uuid": "GPU-46e7612c-dc6a-bbfb-80dc-86df56e4a103"
           },
           {
             "driver": "550.163.01",
             "index": "3",
             "name": "Tesla V100-SXM2-16GB",
-            "uuid": "GPU-e44452f9-e066-90ba-c987-01fe3cdfe1ad"
+            "uuid": "GPU-b42bd86d-252e-7ece-d822-64e172cf8698"
           }
         ],
         "logical_cpus": "128",
-        "node": "16v100n69",
-        "operating_system": "Linux 16v100n69.mr-sai.ai 5.15.0-100-generic #110-Ubuntu SMP Wed Feb 7 13:27:48 UTC 2024 x86_64"
+        "node": "16v100n05",
+        "operating_system": "Linux 16v100n05.mr-sai.ai 5.15.0-100-generic #110-Ubuntu SMP Wed Feb 7 13:27:48 UTC 2024 x86_64"
       },
       {
         "affinity": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          13,
-          14,
-          15,
-          64,
-          65,
-          66,
-          67,
-          68,
-          69,
-          70,
-          71,
-          72,
-          73,
-          74,
-          75,
-          76,
-          77,
-          78,
-          79
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127
         ],
         "cpu": "AMD Ryzen Threadripper PRO 5995WX 64-Cores",
         "devices": [
@@ -122,49 +122,49 @@
             "driver": "550.163.01",
             "index": "0",
             "name": "Tesla V100-SXM2-16GB",
-            "uuid": "GPU-5dd77bb9-3b28-4143-e53b-9e122cf792f6"
+            "uuid": "GPU-de5baa52-2cbd-1fac-b49b-707de7e3c227"
           },
           {
             "driver": "550.163.01",
             "index": "1",
             "name": "Tesla V100-SXM2-16GB",
-            "uuid": "GPU-872dfdd3-90a7-7a8d-f8a2-63c12ca54b3b"
+            "uuid": "GPU-83f498a6-506d-0ae4-14d2-c8ea9e04b961"
           },
           {
             "driver": "550.163.01",
             "index": "2",
             "name": "Tesla V100-SXM2-16GB",
-            "uuid": "GPU-e665b6ba-134c-a1e0-bb86-1f107372b6b3"
+            "uuid": "GPU-0b6052ec-52ca-0b7f-70b3-197ed66fc4b1"
           },
           {
             "driver": "550.163.01",
             "index": "3",
             "name": "Tesla V100-SXM2-16GB",
-            "uuid": "GPU-44738751-db6c-4a95-4791-26e733489813"
+            "uuid": "GPU-c50667d8-d074-0cc4-a708-10dbc96aa689"
           }
         ],
         "logical_cpus": "128",
-        "node": "16v100n70",
-        "operating_system": "Linux 16v100n70.mr-sai.ai 5.15.0-100-generic #110-Ubuntu SMP Wed Feb 7 13:27:48 UTC 2024 x86_64"
+        "node": "16v100n06",
+        "operating_system": "Linux 16v100n06.mr-sai.ai 5.15.0-100-generic #110-Ubuntu SMP Wed Feb 7 13:27:48 UTC 2024 x86_64"
       }
     ],
-    "operating_system": "Linux 16v100n69.mr-sai.ai 5.15.0-100-generic #110-Ubuntu SMP Wed Feb 7 13:27:48 UTC 2024 x86_64",
+    "operating_system": "Linux 16v100n05.mr-sai.ai 5.15.0-100-generic #110-Ubuntu SMP Wed Feb 7 13:27:48 UTC 2024 x86_64",
     "partition": "16V100",
     "threads_per_rank": 1
   },
-  "operating_system": "Linux 16v100n69.mr-sai.ai 5.15.0-100-generic #110-Ubuntu SMP Wed Feb 7 13:27:48 UTC 2024 x86_64",
+  "operating_system": "Linux 16v100n05.mr-sai.ai 5.15.0-100-generic #110-Ubuntu SMP Wed Feb 7 13:27:48 UTC 2024 x86_64",
   "passed": 19,
   "recipe_sha256": "bebd46422dca7b50b7c1fc2684fcf1b26343a038cc6c8d1ae3247664834d74bf",
-  "run_id": "github-46961581211-1",
+  "run_id": "github-47194280294-1",
   "runtime_environment": {
     "UCX_TLS": "^cuda_ipc"
   },
   "scope": "LJ and PPPM CPU/GPU numerical comparisons; 1, 2 and 4 GPUs on one node, and 8 GPUs on two nodes. Timings are diagnostic, not a scaling benchmark.",
   "skipped": 0,
-  "slurm_job": "3185768",
+  "slurm_job": "3253139",
   "source_repository": "https://github.com/lammps/lammps",
   "status": "PASS",
   "tests": 19,
   "url": "https://stardust0831.github.io/lammps/",
-  "version": "Git info (HEAD / 298d7499-modified)"
+  "version": "Git info (HEAD / 62b35e99-modified)"
 }
